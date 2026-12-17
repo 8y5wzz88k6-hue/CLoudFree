@@ -1,0 +1,2 @@
+APP_NAME = 'CLoudFree'
+APP_VERSION = '1.0'
